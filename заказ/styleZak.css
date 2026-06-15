@@ -1,0 +1,633 @@
+body {
+    margin: 0 auto;
+    background-color: #112250;
+    font-family: "Cormorant Infant", serif;
+    font-weight: 700;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* div {
+    border: 2px solid red;
+} */
+
+.error-display {
+    color: red; 
+    text-align: center;
+    margin-bottom: 1vw; 
+    margin-top: 1vw;
+    font-size: 1.3vw;
+} 
+
+.error-display-2 {
+    color: #FF9F1C; 
+    text-align: center;
+    margin-bottom: 1vw; 
+    margin-top: 1vw;
+    font-size: 1.3vw;
+    border: 2px solid white; 
+    width: 50%; 
+    margin: auto; 
+    /* background-color: white;  */
+    border-radius: 1vw;
+} 
+
+nav {
+    width: 100%;
+    height: 4vw;
+    background-color: #3B507D;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    /* position: fixed; */
+    z-index: 100;
+    box-shadow: 2vw 0vw 2vw #112250;
+}
+
+.logot {
+    width: 1.7vw;
+    height: 3.3vw;
+    transition: transform 0.3s ease;
+}
+
+.logot:hover {
+    transform: scale(1.1);
+}
+
+.all {
+    width: 60vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.div-hr-v {
+    height: 2.2vw;
+    border: 0.01vw solid #D9CBC2;
+    border-radius: 1vw;
+    opacity: 0.6;
+}
+
+.a1, .a-nomer-nav {
+    font-size: 1.1vw;
+    font-weight: 550;
+    color: #F5F0EA;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.a1:hover {
+    transform: scale(1.1);
+    text-shadow: 0vw 0vw 0.2vw #E0C58E;
+}
+
+.div-tele {
+    display: flex;
+    align-items: center;
+}
+
+.tel {
+    width: 1.5vw;
+    height: 1.5vw;
+    margin-right: 1vw;
+}
+
+.logot2 {
+    display: none;
+    position: absolute;
+    left: 50vw;
+    top: 1vw;
+    width: 4vw;
+    height: 7vw;
+}
+
+#menu {
+    display: none;
+}
+
+.burger {
+    display: none;
+    justify-content: flex-end;
+    flex-direction: column;
+    cursor: pointer;
+    position: absolute; 
+    top: 1vw; 
+    left: 1vw;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+    background-color: #112250;
+} 
+
+.all-fot {
+    margin: auto;
+    margin-top: 2vw;
+    width: 82%;
+    height: 5vw;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.tel2 {
+    width: 4vw;
+    height: 4vw;
+}
+
+.nomer {
+    font-size: 1.8vw;
+    color: #ffffff;
+    margin-left: 1vw;
+}
+
+.a-nomer {
+    text-decoration: none;
+    font-size: 1.8vw;
+    color: #ffffff;
+}
+
+.all-soc {
+    width: 10vw;
+    height: 5vw;
+    float: right;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.social {
+    width: 4vw;
+    height: 4vw;
+    transition: transform 0.3s ease;
+}
+
+.social:hover {
+    transform: scale(1.1);
+}
+
+.div-hr-2 {
+    margin: auto;
+    margin-top: 1vw;
+    border: 0.1vw solid white;
+    width: 90vw;
+}
+
+.text-fot {
+    margin: auto;
+    width: 19vw;
+    font-size: 1.8vw;
+    color: #ffffff;
+    padding: 2vw 0vw 2vw 0vw;
+    /* border: 2px solid red; */
+}
+
+.all-div {
+    margin: auto;
+    width: 80%;
+    height: auto;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding-top: 3vw;
+    gap: 2vw;
+}
+
+.all-div3{
+    /* border: 2px solid red; */
+    border: 0.2vw solid white;
+    width: 35vw;
+    max-width: 35vw;
+    height: 50vw;
+    text-align: center;
+    color: white;
+    font-size: 1.5vw;
+    box-sizing: border-box;
+}
+
+.a-alldiv3 {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    color: white;
+    font-size: 1.5vw;
+    margin-top: 1vw;
+}
+
+.div-for-noteassor {
+    /* border: 2px solid red; */
+    margin-top: 2vw;
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2vw;
+    box-sizing: border-box;
+}
+
+.photo-assor {
+    width: 13vw;
+}
+
+.all-div2{
+    /* border: 2px solid red; */
+    width: 30%;
+    height: auto;
+}
+
+h1 {
+    font-size: 2vw;
+    margin-top: 2vw;
+    color: #F5F0EA;
+    text-align: center;
+}
+
+.form-columns {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: row;
+    gap: 3vw;
+    /* width: 80%; */
+}
+
+.form-main {
+    /* border: 2px solid red; */
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+
+.all-all {
+    margin: 0vw auto;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+    height: auto;
+    /* border: 2px solid red; */
+}
+
+.dropdown, .all-input {
+    font-family: "Cormorant Infant", serif;
+    font-weight: 700;
+    color: #F5F0EA;
+    text-align: center;
+    margin-bottom: 3vw;
+    width: 22vw;
+    height: 3.5vw;
+    font-size: 1.7vw;
+    border: 0.15vw solid #F5F0EA;
+    background-color: #112250;
+    appearance: none;
+    border-radius: 0vw;
+} 
+
+.inp-photo {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    font-family: "Cormorant Infant", serif;
+    font-weight: 700;
+    color: #F5F0EA;
+    text-align: center;
+    margin-bottom: 3vw;
+    width: 22vw;
+    height: 3.5vw;
+    font-size: 1.1vw;
+    border: 0.15vw solid #F5F0EA;
+    background-color: #112250;
+    appearance: none;
+    border-radius: 0vw;
+    box-sizing: border-box;
+    padding-top: 0.7vw;
+}
+
+.option-c {
+    font-family: "Cormorant Infant", serif;
+    font-weight: 700;
+    color: #112250;
+    background-color: #F5F0EA;
+}
+
+.label-text {
+    color: white;
+    font-size: 1.5vw;
+    margin-bottom: 0.9vw;
+}
+
+.label-text-mini-price {
+    color: white;
+    font-size: 1vw;
+    margin-bottom: 2.9vw;
+    text-align: left;
+}
+
+.inp {
+    padding: 1vw 0 0 1vw;
+    font-size: 1.7vw;
+    width: 22vw;
+    height: 7vw;
+    border: 0.15vw solid #F5F0EA;
+    background-color: #112250;
+    font-family: "Cormorant Infant", serif;
+    font-weight: 700;
+    color: #F5F0EA;
+    margin-bottom: 3vw;
+}
+
+.input-checkbox {
+    /* appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none; */
+    width: 2vw;
+    height: 2vw;
+    border: 0.15vw solid #F5F0EA;
+    accent-color: #112250;
+    margin-bottom: 1vw;
+    border-radius: 0;
+}
+
+.div-for-checkbox {
+    display: flex;
+    align-items: center;
+    margin: 0.9vw 0vw 3vw 0vw;
+    gap: 1vw;
+    display: flex;
+    justify-content: space-between;
+} 
+
+.but {
+    width: 18vw;
+    height: 2vw;
+    background-color: #E0C58E;
+    border: none;
+    color: #112250;
+    font-weight: 700;
+    font-size: 1.2vw;
+    font-family: "Cormorant Infant", serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: shine 3s infinite linear;
+    transition: transform 0.3s ease;
+    margin: auto;
+    margin-bottom: 1vw;
+    cursor: pointer;
+}
+
+.but:hover {
+    transform: scale(1.1);
+}
+
+.option-strelka1 {
+    position: absolute;
+    top: 13vw;
+    left: 57vw;
+    width: 2.2vw;
+    height: 0.8vw;
+}
+
+.option-strelka2 {
+    position: absolute;
+    top: 19.5vw;
+    left: 57vw;
+    width: 2.2vw;
+    height: 0.8vw;
+}
+
+.option-strelka3 {
+    position: absolute;
+    top: 26vw;
+    left: 57vw;
+    width: 2.2vw;
+    height: 0.8vw;
+}
+
+.option-strelka4 {
+    position: absolute;
+    top: 32.5vw;
+    left: 57vw;
+    width: 2.2vw;
+    height: 0.8vw;
+}
+
+.burger {
+    display: none;
+    justify-content: flex-end;
+    flex-direction: column;
+    cursor: pointer;
+    position: absolute; 
+    top: 1vw; 
+    left: 1vw;
+}
+
+.linee {
+    width: 4vw;
+    height: 0.3vw;
+    background-color: #F5F0EA;
+    margin: 0.5vw 0 0.5vw 0.5vw;
+    border-radius: 1vw;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+
+#menu {
+    display: none;
+}
+
+::-webkit-scrollbar {
+    width: 10px;  
+    height: 8px;  
+}
+
+::-webkit-scrollbar-track {
+    background: #1a2d5a; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #E0C58E; 
+    border-radius: 10px;
+    border: 2px solid #1a2d5a;  
+}
+
+@media (max-width: 450px) {
+    nav {
+        display: none;
+    }
+
+    .logot2 {
+        display: flex;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    #menu {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        width: 90%;
+        height: 60vw;
+        position: absolute;
+        top: 5vw;
+        left: 0;
+        background-color: #112250;
+        z-index: 100;
+    }
+
+    #menu.active {
+        display: flex;
+    }
+
+    .a1, .a-nomer-nav {
+        font-size: 4vw;
+        text-align: center;
+        margin-bottom: 1vw;
+    }
+
+    .dropdown, #photoInput, #color, #photoref {
+        border: 0.3vw solid #F5F0EA;
+        width: 50vw;
+        height: 8vw;
+        font-size: 4vw;
+        padding-left: 3vw;
+    } 
+    
+    .option-strelka1, .option-strelka2, .option-strelka3, .option-strelka4 {
+        width: 6vw;
+        height: 2vw;
+    }
+
+    .option-strelka1 {
+        position: absolute;
+        top: 13.5vw;
+        left: 62vw;
+    }
+
+    .option-strelka2 {
+        position: absolute;
+        top: 24.5vw;
+        left: 62vw;
+    }
+
+    .option-strelka3 {
+        position: absolute;
+        top: 35.5vw;
+        left: 62vw;
+    }
+
+    .option-strelka4 {
+        position: absolute;
+        top: 46.5vw;
+        left: 62vw;
+    }
+
+    .all-all {
+        width: 100%;
+    }
+
+    .inp {
+        margin-left: 0vw;
+        width: 55vw;
+        height: 20vw;
+        font-size: 3vw;
+    }
+
+    .but {
+        width: 45vw;
+        height: 7vw;
+        font-size: 3vw;
+    }
+
+    h1 {
+        font-size: 5vw;
+        margin-top: 10vw;
+    }
+
+    .all-fot {
+        flex-direction: column;
+        height: 23vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .text-fot {
+        font-size: 3vw;
+        width: 32vw;
+    }
+
+    .tel2 {
+        width: 7vw;
+        height: 7vw;
+        margin-top: 3vw;
+        margin-bottom: 2vw;
+    }
+
+    .nomer {
+        font-size: 3vw;
+        margin-top: 3vw;
+        margin-bottom: 2vw;
+    }
+
+    .all-soc {
+        width: 30%;
+        height: 10vw;
+        margin-bottom: 2vw;
+    }
+
+    .social {
+        width: 9vw;
+        height: 9vw;
+    }
+
+    .a-nomer {
+        font-size: 4vw;
+    }
+
+    .all-div3 {
+        display: none;
+    }
+
+    .label-text {
+        font-size: 3.6vw;
+    }
+
+    .input-checkbox {
+        width: 4vw;
+        height: 4vw;
+    }
+
+    .error-display {
+        font-size: 3vw;
+    }
+    .label-text-mini-price {
+        font-size: 3vw;
+        margin-bottom: 6vw;
+    }
+}
+
+

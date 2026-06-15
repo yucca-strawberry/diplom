@@ -1,0 +1,770 @@
+body {
+    margin: 0 auto;
+    background-color: #F5F0EA;
+    font-family: "Cormorant Infant";
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+/* div {
+    border: 2px solid red;
+} */
+
+nav {
+    width: 100%;
+    height: 4vw;
+    background-color: #3B507D;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: fixed;
+    z-index: 100;
+    box-shadow: 2vw 0vw 2vw #112250;
+}
+
+.logot {
+    width: 1.7vw;
+    height: 3.3vw;
+    transition: transform 0.3s ease;
+}
+
+.logot:hover {
+    transform: scale(1.1);
+}
+
+.all {
+    width: 60vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.div-hr-v {
+    height: 2.2vw;
+    border: 0.01vw solid #D9CBC2;
+    border-radius: 1vw;
+    opacity: 0.6;
+}
+
+.a1, .a-nomer-nav {
+    font-size: 1.1vw;
+    font-weight: 550;
+    color: #F5F0EA;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.a1:hover {
+    transform: scale(1.1);
+    text-shadow: 0vw 0vw 0.2vw #E0C58E;
+}
+
+.div-tele {
+    display: flex;
+    align-items: center;
+}
+
+.tel {
+    width: 1.5vw;
+    height: 1.5vw;
+    margin-right: 1vw;
+}
+
+.logot2 {
+    display: none;
+    position: absolute;
+    left: 50vw;
+    top: 1vw;
+    width: 4vw;
+    height: 7vw;
+}
+
+#menu {
+    display: none;
+}
+
+.burger {
+    display: none;
+    justify-content: flex-end;
+    flex-direction: column;
+    cursor: pointer;
+    position: absolute; 
+    top: 1vw; 
+    left: 1vw;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.glavnaya {
+    margin-top: 5vw;
+    height: 35vw;
+    background-color: #F5F0EA;
+}
+
+.aaa {
+    width: 90vw;
+    height: 35vw;
+    margin: 0 auto;
+    margin-top: 3vw;
+    border: 0.2vw solid #3B507D;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: #112250;
+    font-size: 3vw;
+    font-weight: 550;
+}
+
+.aaa-span {
+    font-size: 2vw;
+}
+
+.div-hr {
+    width: 40vw;
+    border: 0.1vw solid #112250;
+    border-radius: 1vw;
+    margin-top: 3vw;
+}
+
+.but {
+    width: 18vw;
+    height: 2vw;
+    background-color: #E0C58E;
+    color: #112250;
+    margin-top: 3vw;
+    font-size: 1.2vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: gray 0vw 1vw 2vw 0vw;
+    text-decoration: none;
+    animation: shine 3s infinite linear;
+    transition: transform 0.3s ease;
+}
+
+.but:hover {
+    transform: scale(1.1);
+}
+
+@keyframes shine {
+    0% {
+        background-color: #E0C58E;
+    }
+    60% {
+        background-color: #f0e1c2;
+    }
+    100% {
+        background-color: #E0C58E;
+    }
+  }
+
+.glav2 {
+    height: auto;
+    background-color: #ffffff;
+}
+
+.bbb {
+    width: 85vw;
+    height: 39vw;
+    margin: auto;
+    margin-top: 3vw;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    font-size: 3vw;
+}
+
+.podlohka {
+    width: 27vw;
+    height: 34vw;
+    background-color: #112250;
+    border-radius: 12vw 12vw 0vw 0vw;
+}
+
+.text-glav {
+    width: 47vw;
+    height: 32vw;
+    font-size: 1.48vw;
+    color: #112250;
+    font-weight: 750;
+    text-align: left;
+}
+
+.glav-photo {
+    position: absolute;
+    width: 34vw;
+    height: 36vw;
+    transition: transform 0.3s ease;
+}
+
+.glav-photo:hover {
+    transform: scale(1.05);
+    transform-origin: bottom left;
+}
+
+.backgr {
+    background-color: #E0C58E;
+    border-radius: 1vw;
+}
+
+.backgr2 {
+    background-color: #D9CBC2;
+    border-radius: 1vw;
+}
+
+.yakor {
+    width: 100%;
+    height: 7vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.a2 {
+    font-size: 1.5vw;
+    font-weight: 700;
+    color: #112250;
+}
+
+.star {
+    width: 1.7vw;
+    height: 1.7vw;
+}
+
+.glav3 {
+    width: 100%;
+    height: auto;
+    background-color: #F5F0EA;
+    margin-top: 2vw;
+}
+
+.zagolovok {
+    font-size: 3vw;
+    font-weight: 700;
+    color: #112250;
+    margin-left: 2vw;
+}
+
+.zagolovok2 {
+    width: 32vw;
+    font-size: 3vw;
+    font-weight: 700;
+    color: #112250;
+    margin-right: 2vw;
+    display: flex;
+    justify-content: end;
+}
+
+.liniya {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+
+.line {
+    border: 0.3vw solid #112250;
+    width: 98%;
+    margin-top: 1vw;
+}
+
+.line2 {
+    border: 0.3vw solid #112250;
+    width: 100%;
+    margin-top: 1vw;
+    margin-left: 0vw;
+}
+
+.all-zag {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.all-notes {
+    margin-top: 3vw;
+    width: 100%;
+    height: 30vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.all-photo {
+    width: 21vw;
+    height: 27vw;
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+} 
+
+.photo-not {
+    width: 18vw;
+    height: 18vw;
+    transition: transform 0.3s ease;
+}
+
+.photo-not:hover {
+    transform: scale(1.06);
+}
+
+.text-note {
+    height: 8vw;
+    margin-top: 1vw;
+    color: #112250;
+    font-size: 2vw;
+    text-align: center;
+    font-weight: 650;
+    line-height: 1.2vw;
+    text-decoration: none;
+}
+
+.text-note-span {
+    font-size: 1.4vw;
+}
+
+.all-not {
+    margin: auto;
+    margin-top: 3vw;
+    margin-bottom: 6vw;
+    width: 83%;
+    height: auto;
+    display: flex;
+    align-items: center;
+}
+
+.photo-not2 {
+    width: 23vw;
+    height: 23vw;
+    transition: transform 0.3s ease;
+}
+
+.photo-not2:hover {
+    transform: scale(1.06);
+}
+
+.text-note2 {
+    color: #112250;
+    font-size: 1.8vw;
+    height: auto;
+    margin-left: 4vw;
+    font-weight: 650;
+    width: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.text-note22 {
+    color: #112250;
+    font-size: 1.8vw;
+    height: auto;
+    margin-right: 4vw;
+    font-weight: 650;
+    width: auto;
+    text-align: right;
+    display: flex;
+    justify-content: end;
+    flex-direction: column;
+}
+
+.span-text-note {
+    font-size: 3vw;
+    color: #3B507D;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+    background-color: #112250;
+} 
+
+.all-fot {
+    margin: auto;
+    margin-top: 2vw;
+    width: 82%;
+    height: 5vw;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.tel2 {
+    width: 4vw;
+    height: 4vw;
+}
+
+.nomer {
+    font-size: 1.8vw;
+    color: #ffffff;
+    margin-left: 1vw;
+    
+}
+
+.a-nomer {
+    text-decoration: none;
+    font-size: 1.8vw;
+    color: #ffffff;
+}
+
+.all-soc {
+    width: 10vw;
+    height: 5vw;
+    float: right;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+}
+
+.social {
+    width: 4vw;
+    height: 4vw;
+    transition: transform 0.3s ease;
+}
+
+.social:hover {
+    transform: scale(1.1);
+}
+
+.div-hr-2 {
+    margin: auto;
+    margin-top: 1vw;
+    border: 0.1vw solid white;
+    width: 90vw;
+}
+
+.text-fot {
+    margin: auto;
+    width: 18vw;
+    font-size: 1.8vw;
+    color: #ffffff;
+    padding: 2vw 0vw 2vw 0vw;
+}
+
+.accordion {
+    font-family: "Cormorant Infant";
+    /* max-width: 35vw; */
+    width: 48%;
+    margin: 1vw auto;
+}
+
+.accordion-header {
+    color: #112250;
+    font-size: 1.5vw;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.8vw 0.8vw;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+}
+
+.accordion-header {
+    font-size: 2vw;
+    font-weight: bold;
+    color: #112250;
+    transition: transform 0.3s;
+}
+
+.toggle-icon {
+    font-size: 2vw;
+    font-weight: bold;
+    color: #112250;
+    transition: transform 0.3s;
+}
+
+.accordion-content {
+    font-size: 1.5vw;
+    font-weight: 600;
+    max-height: 0;
+    color: #112250;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+}
+
+/* Активный элемент */
+.accordion-item.active .accordion-header .toggle-icon {
+    transform: rotate(-180deg);
+}
+
+.accordion-item.active .accordion-content {
+    max-height: auto; 
+    padding-left: 1vw;
+}
+
+::-webkit-scrollbar {
+    width: 10px;  
+    height: 8px;  
+}
+
+::-webkit-scrollbar-track {
+    background: #1a2d5a; 
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #E0C58E; 
+    border-radius: 10px;
+    border: 2px solid #1a2d5a;  
+}
+
+@media (max-width: 450px) {
+    nav {
+        display: none;
+    }
+
+    .logot2 {
+        display: flex;
+    }
+
+    .burger {
+        display: flex;
+    }
+
+    #menu {
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        width: 90%;
+        height: 60vw;
+        position: absolute;
+        top: 5vw;
+        left: 0;
+        background-color: #112250;
+        z-index: 100;
+    }
+
+    #menu.active {
+        display: flex;
+    }
+
+    .a1, .a-nomer-nav {
+        font-size: 4vw;
+        text-align: center;
+        margin-bottom: 1vw;
+    }
+    .aaa-span {
+        font-size: 5vw;
+    }
+
+    .glavnaya {
+        height: 70vw;
+    }
+
+    .aaa {
+        height: 70vw;
+        font-size: 6vw;
+    }
+
+    .but {
+        width: 70%;
+        height: 5vw;
+        font-size:4vw;
+    }
+
+    .linee, .linee2 {
+        background-color: #112250;
+        border-radius: 2vw;
+        width: 6vw;
+        height: 0.6vw;
+        margin: 0.8vw 0 0.5vw 0.5vw;
+    }
+    
+    .bbb {
+        width: 85vw;
+        height: 180vw;
+        margin: auto;
+        margin-top: 3vw;
+        margin-bottom: 2vw;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .podlohka {
+        width: 50vw;
+        height: 70vw;
+        background-color: #112250;
+        border-radius: 22vw 22vw 0vw 0vw;
+        margin-top: 2vw;
+    }
+    
+    .text-glav {
+        width: 90%;
+        height: auto;
+        font-size: 4vw;
+        color: #112250;
+        font-weight: 750;
+        text-align: center;
+    }
+    
+    .glav-photo {
+        position: absolute;
+        top: 86.5vw;
+        left: 25vw;
+        width: 60vw;
+        height: 68vw;
+    }
+
+    .yakor {
+        margin-top: 1vw;
+        width: 100%;
+        height: 53vw;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        flex-direction: column;
+    }
+
+    .a2 {
+        font-size: 5vw;
+    }
+
+    .star {
+        width: 4vw;
+        height: 4vw;
+    }
+
+    .zagolovok {
+        font-size: 6vw;
+        width: 50vw;
+    }
+
+    .line {
+        border: 0.7vw solid #112250;
+    }
+
+    .zagolovok2 {
+        font-size: 6vw;
+        width: 90vw;
+    }
+    
+    .line2 {
+        border: 0.7vw solid #112250;
+    }
+
+    .all-notes {
+        margin-top: 3vw;
+        width: 100%;
+        height: 240vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .photo-not {
+        width: 50vw;
+        height: 50vw;
+    }
+    
+    .text-note {
+        width: 400%;
+        color: #112250;
+        font-size: 7vw;
+        line-height: 3vw;
+        padding-top: 3vw;
+    }
+    
+    .text-note-span {
+        width: 300%;
+        height: auto;
+        font-size: 4vw;
+    }
+
+    .span-text-note {
+        font-size: 5vw;
+        margin-top: 2vw;
+    }
+
+    .text-note2,.text-note22 {
+        font-size: 4.3vw;
+        text-align: center;
+    }
+
+    .photo-not2 {
+        width: 50vw;
+        height: 50vw;
+    }
+
+    .all-not {
+        flex-direction: column;
+    }
+
+    .all-not2 {
+        flex-direction: column;
+        flex-direction: column-reverse;
+    }
+
+    .all-fot {
+        flex-direction: column;
+        height: 23vw;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .text-fot {
+        font-size: 3vw;
+        width: 30vw;
+    }
+
+    .tel2 {
+        width: 7vw;
+        height: 7vw;
+        margin-top: 3vw;
+        margin-bottom: 2vw;
+    }
+
+    .nomer {
+        font-size: 3vw;
+        margin-top: 3vw;
+        margin-bottom: 2vw;
+    }
+
+    .all-soc {
+        width: 30%;
+        height: 10vw;
+        margin-bottom: 2vw;
+    }
+
+    .social {
+        width: 9vw;
+        height: 9vw;
+    }
+
+    .accordion {
+        width: 80%;
+        margin: 8vw 0 7vw 6vw;
+    }
+
+    .accordion-header{
+        font-size: 5vw;
+        margin-bottom: 4vw;
+    }
+
+    .toggle-icon {
+        font-size: 5vw;
+    }
+
+    .accordion-content {
+        font-size: 4.5vw;
+        margin-bottom: 5vw;
+    }
+    .a-nomer {
+        font-size: 4vw;
+    }
+}
